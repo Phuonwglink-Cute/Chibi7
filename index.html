@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ff8fc2" />
+  <meta name="description" content="Phuong Linh Cutee — Sweet Pink V2 Premium v2.3, trang cá nhân nữ tính, sang trọng và cân đối." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Phuong Linh Cutee | Sweet Pink V2 Premium v2.3</title>
+  <link rel="preload" href="background.JPG" as="image" />
+  <link rel="preload" href="avatar.jpg" as="image" />
+  <link rel="preload" href="music.JPG" as="image" />
+  <link rel="preload" href="01.jpg" as="image" />
+  <link rel="preload" href="02.jpg" as="image" />
+  <link rel="preload" href="03.jpg" as="image" />
+  <link rel="preload" href="04.jpg" as="image" />
+  <link rel="preload" href="05.JPG" as="image" />
+  <link rel="preload" href="06.JPG" as="image" />
+  <link rel="preload" href="music.mp3" as="audio" />
+  <link rel="preload" href="music2.mp3" as="audio" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+  <div id="effectsLayer" class="effects" aria-hidden="true"></div>
+
+  <svg class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 2l2.2 5.9L20 10.1l-5.8 2.2L12 18l-2.2-5.7L4 10.1l5.8-2.2L12 2Z" fill="currentColor"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M14 8.5h2.2V6H14c-2.2 0-3.7 1.5-3.7 3.9V12H8v2.7h2.3V19H13v-4.3h2.4L16 12H13v-2c0-.9.5-1.5 1-1.5Z" fill="currentColor"/></symbol>
+    <symbol id="icon-tiktok" viewBox="0 0 24 24"><path d="M14 3c.3 1.9 1.5 3.6 3 4.4v2.8c-1.4 0-2.6-.4-3.8-1.1v5.6c0 3-2.3 5.3-5.3 5.3S2.7 17.7 2.7 14.7c0-2.9 2.2-5.2 5-5.3v2.8c-1.2.1-2.2 1.1-2.2 2.4 0 1.3 1 2.4 2.4 2.4 1.5 0 2.5-1 2.5-2.5V3H14Z" fill="currentColor"/><path d="M14 3c.5 2.2 2.1 4 4.4 4.6v2.7c-1.6 0-3.1-.4-4.4-1.1V3Z" fill="currentColor" opacity=".78"/></symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="12" cy="12" r="3.7" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 5.7v12.6c0 1 1.1 1.7 2 1.1l9.1-6.3c.8-.5.8-1.7 0-2.2L10 4.6c-.9-.6-2 .1-2 1.1Z" fill="currentColor"/></symbol>
+    <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M6.5 5.5h3.6v13H6.5v-13Zm7.4 0h3.6v13h-3.6v-13Z" fill="currentColor"/></symbol>
+    <symbol id="icon-prev" viewBox="0 0 24 24"><path d="M17 6.5v11a.8.8 0 0 1-1.3.6L8.5 12.6a.8.8 0 0 1 0-1.3l7.2-5.5A.8.8 0 0 1 17 6.5Zm-10 0v11a.8.8 0 0 0 1.3.6l7.2-5.5a.8.8 0 0 0 0-1.3l-7.2-5.5A.8.8 0 0 0 7 6.5Z" fill="currentColor"/></symbol>
+    <symbol id="icon-next" viewBox="0 0 24 24"><path d="M7 6.5v11a.8.8 0 0 0 1.3.6l7.2-5.5a.8.8 0 0 0 0-1.3L8.3 5.9A.8.8 0 0 0 7 6.5Zm10 0v11a.8.8 0 0 1-1.3.6l-7.2-5.5a.8.8 0 0 1 0-1.3l7.2-5.5a.8.8 0 0 1 1.3.6Z" fill="currentColor"/></symbol>
+    <symbol id="icon-loop" viewBox="0 0 24 24"><path d="M7.2 7.3h8.7l-1.8-1.8 1.4-1.4 4.1 4.1-4.1 4.1-1.4-1.4 1.8-1.8H7.2a3.3 3.3 0 0 0 0 6.6h2.1v2H7.2a5.3 5.3 0 0 1 0-10.6Zm9.6 9.4h-8.7l1.8 1.8-1.4 1.4-4.1-4.1 4.1-4.1 1.4 1.4-1.8 1.8h8.7a3.3 3.3 0 0 0 0-6.6h-2.1v-2h2.1a5.3 5.3 0 0 1 0 10.6Z" fill="currentColor"/></symbol>
+    <symbol id="icon-volume" viewBox="0 0 24 24"><path d="M4 9.5v5h3.3l4.6 4V5.5l-4.6 4H4Z" fill="currentColor"/><path d="M15.8 8.2a5.8 5.8 0 0 1 0 7.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/><path d="M18.5 5.5a9.3 9.3 0 0 1 0 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none" opacity=".85"/></symbol>
+    <symbol id="icon-mute" viewBox="0 0 24 24"><path d="M4 9.5v5h3.3l4.6 4V5.5l-4.6 4H4Z" fill="currentColor"/><path d="M16.4 8.1 20 11.7M20 8.1l-3.6 3.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <div class="page">
+    <header class="topbar glass">
+      <a class="brand" href="#home">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-spark"></use></svg></span>
+        <span class="brand-text"><strong data-bind="name">Phuong Linh Cutee</strong><small>Sweet Pink V2 Premium v2.3</small></span>
+      </a>
+
+      <nav class="nav desktop-nav" aria-label="Điều hướng chính">
+        <a href="#home">Trang đầu</a>
+        <a href="#music">Music</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <button id="menuBtn" class="icon-btn menu-btn" type="button" aria-label="Mở menu" aria-controls="mobileDrawer" aria-expanded="false"><svg viewBox="0 0 24 24"><use href="#icon-menu"></use></svg></button>
+    </header>
+
+    <div id="mobileDrawer" class="drawer" aria-hidden="true">
+      <div class="drawer-panel glass">
+        <div class="drawer-head"><span>Menu</span><button id="closeMenu" class="icon-btn icon-btn--small" type="button" aria-label="Đóng menu"><svg viewBox="0 0 24 24"><use href="#icon-close"></use></svg></button></div>
+        <nav class="drawer-nav" aria-label="Điều hướng phụ">
+          <a href="#home">Trang đầu</a>
+          <a href="#music">Music</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#about">About</a>
+        </nav>
+      </div>
+    </div>
+
+    <main>
+      <section id="home" class="hero-section reveal">
+        <div class="layout-grid">
+          <article class="hero-panel glass">
+            <div class="hero-layout">
+              <div class="hero-copy">
+                <span class="hero-kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-spark"></use></svg> Girl Profile • Premium Pink</span>
+                <h1 class="hero-title" data-bind="name">Phuong Linh Cutee</h1>
+                <p class="hero-subtitle" data-bind="subtitle">Trang cá nhân màu hồng nữ tính, sang trọng và cân đối — nhẹ nhàng, ngọt ngào nhưng vẫn hiện đại và tinh tế hơn.</p>
+                <div id="chipRow" class="chip-row" aria-label="Điểm nổi bật"></div>
+              </div>
+              <div class="avatar-block">
+                <div class="avatar-wrap">
+                  <img class="avatar" src="avatar.jpg" alt="Avatar Phuong Linh Cutee" />
+                </div>
+              </div>
+            </div>
+
+            <div id="socialRow" class="social-grid" aria-label="Mạng xã hội"></div>
+            <div id="highlights" class="mini-row" aria-label="Tóm tắt"></div>
+          </article>
+
+          <aside class="music-shell glass reveal" id="music">
+            <div class="music-head">
+              <span class="music-badge">Now Playing</span>
+              <span id="trackIndex" class="track-index">01 / 02</span>
+            </div>
+            <div class="music-main">
+              <div class="music-cover-wrap">
+                <span class="music-cover-shine" aria-hidden="true"></span>
+                <img class="music-cover" src="music.JPG" alt="Bìa nhạc" />
+              </div>
+              <div class="music-meta">
+                <h2 id="musicTitle" class="music-title">Cưới Luôn Được Không Remix</h2>
+                <p id="musicArtist" class="music-artist">Phuong Linh</p>
+                <div class="music-progress">
+                  <div class="progress-line">
+                    <span id="currentTime" class="progress-time-start">0:00</span>
+                    <input id="progress" type="range" min="0" max="0" value="0" />
+                    <span id="duration" class="progress-time-end">0:00</span>
+                  </div>
+                  <div class="progress-time"><span>Phát triển cảm xúc</span><span>Chất lượng premium</span></div>
+                </div>
+                <div class="music-controls" aria-label="Điều khiển nhạc">
+                  <button id="prevBtn" class="control-btn" type="button" aria-label="Bài trước"><svg viewBox="0 0 24 24"><use href="#icon-prev"></use></svg></button>
+                  <button id="playBtn" class="control-btn control-btn--play" type="button" aria-label="Phát / tạm dừng"><svg viewBox="0 0 24 24"><use href="#icon-play"></use></svg></button>
+                  <button id="nextBtn" class="control-btn" type="button" aria-label="Bài tiếp"><svg viewBox="0 0 24 24"><use href="#icon-next"></use></svg></button>
+                  <button id="loopBtn" class="control-btn" type="button" aria-label="Lặp lại"><svg viewBox="0 0 24 24"><use href="#icon-loop"></use></svg></button>
+                  <button id="muteBtn" class="control-btn" type="button" aria-label="Tắt tiếng"><svg viewBox="0 0 24 24"><use href="#icon-volume"></use></svg></button>
+                </div>
+                <div id="playlistStrip" class="playlist-strip" aria-label="Playlist"></div>
+              </div>
+            </div>
+            <audio id="audio" preload="metadata"></audio>
+          </aside>
+        </div>
+      </section>
+
+      <section id="gallery" class="section-block reveal">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">🌸 Album ảnh</span>
+            <h2>Khoảnh khắc dịu dàng</h2>
+          </div>
+          <p>6 bức ảnh được sắp xếp cân bằng, thoáng và dễ thương nhưng vẫn thật sang trọng.</p>
+        </div>
+        <div class="gallery-shell glass">
+          <div id="galleryGrid" class="gallery-grid" aria-label="Album ảnh"></div>
+        </div>
+      </section>
+
+      <section id="about" class="section-block reveal">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">💗 About</span>
+            <h2>Một góc nhỏ dành cho những điều mềm mại</h2>
+          </div>
+          <p>Thiết kế nhẹ nhàng, cân đối và tinh tế để trang cá nhân vẫn nổi bật mà không bị rối mắt.</p>
+        </div>
+        <div class="about-shell glass">
+          <div class="about-grid">
+            <article class="about-card">
+              <h3>💖 Phuong Linh Cutee</h3>
+              <p data-bind="about">Mình yêu những chi tiết mềm mại, tinh tế và cảm giác premium vừa đủ. Trang này được thiết kế để giữ mọi thứ gọn gàng, dễ thương, cân bằng và nổi bật theo cách nhẹ nhàng nhất.</p>
+            </article>
+            <div class="about-notes">
+              <div class="note-pill">🌸 Hồng pastel mềm mại và sang.</div>
+              <div class="note-pill">💗 Hiệu ứng nhẹ nhàng, không gây nặng trang.</div>
+              <div class="note-pill">✨ Tối ưu cho iPhone, Android và GitHub Pages.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><strong data-bind="footer">© 2026 Phuong Linh Cutee</strong></footer>
+  </div>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <div class="lightbox-panel">
+      <div class="lightbox-top">
+        <div id="lightboxTitle" class="lightbox-title">01</div>
+        <div class="lightbox-actions">
+          <button id="lightboxClose" class="lightbox-btn" type="button" aria-label="Đóng"><svg viewBox="0 0 24 24"><use href="#icon-close"></use></svg></button>
+        </div>
+      </div>
+      <img id="lightboxImage" class="lightbox-image" src="" alt="" />
+      <div class="lightbox-nav">
+        <button id="lightboxPrev" class="lightbox-btn" type="button" aria-label="Ảnh trước"><svg viewBox="0 0 24 24"><use href="#icon-prev"></use></svg></button>
+        <button id="lightboxNext" class="lightbox-btn" type="button" aria-label="Ảnh tiếp"><svg viewBox="0 0 24 24"><use href="#icon-next"></use></svg></button>
+      </div>
+    </div>
+  </div>
+
+  <button id="backTop" class="back-top" type="button" aria-label="Lên đầu trang"><svg viewBox="0 0 24 24"><use href="#icon-spark"></use></svg></button>
+</body>
+</html>
